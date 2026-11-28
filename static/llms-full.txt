@@ -92,9 +92,9 @@ He is a great fit for engineering teams leveling up on modern Java/Kotlin, testi
 - [Tales from the jar side: Community Over Code, A Groovy Podcast, Edinburgh castle, Gemini 4 called Argon, and the usual Social Media Stuff](https://kenkousen.substack.com/p/tales-from-the-jar-side-community) — Mon, 19 Oct 2026
 
 # Recent YouTube videos (link the video URL when relevant)
+- [I Built a Star Trek Communicator with Claude (Artifact to Desktop App)](https://www.youtube.com/watch?v=GNlhfxiw35g) — 2026-11-28
 - [AI Tools for Academic Success  (Trinity College first-year orientation,)](https://www.youtube.com/watch?v=zLgsNOeqfU8) — 2026-11-02
 - [How I Use Any AI Model With Claude Code (Full Setup)](https://www.youtube.com/watch?v=gb2X5feZNak) — 2026-09-27
 - [I "Distilled" Claude for $1.61 — Here's What Actually Transferred](https://www.youtube.com/watch?v=vd0K9_Ez1kU) — 2026-03-02
 - [I stopped hating UI tests (here's why)](https://www.youtube.com/watch?v=-wyHSKOCZXs) — 2026-02-23
 - [I Created a Working Star Trek Computer (Full Java Stack)](https://www.youtube.com/watch?v=q8sXNXR6iKc) — 2026-02-17
-- [RAG Fundamentals: Hands on with LangChain, Spring AI, & LangChain4j](https://www.youtube.com/watch?v=3kMwv7Kraxk) — 2026-02-13

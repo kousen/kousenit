@@ -33,6 +33,11 @@
   ],
   "videos": [
     {
+      "title": "I Built a Star Trek Communicator with Claude (Artifact to Desktop App)",
+      "url": "https://www.youtube.com/watch?v=GNlhfxiw35g",
+      "date": "2026-11-28"
+    },
+    {
       "title": "AI Tools for Academic Success  (Trinity College first-year orientation,)",
       "url": "https://www.youtube.com/watch?v=zLgsNOeqfU8",
       "date": "2026-11-02"
@@ -56,11 +61,6 @@
       "title": "I Created a Working Star Trek Computer (Full Java Stack)",
       "url": "https://www.youtube.com/watch?v=q8sXNXR6iKc",
       "date": "2026-02-17"
-    },
-    {
-      "title": "RAG Fundamentals: Hands on with LangChain, Spring AI, & LangChain4j",
-      "url": "https://www.youtube.com/watch?v=3kMwv7Kraxk",
-      "date": "2026-02-13"
     }
   ]
 }
